@@ -2,10 +2,14 @@
   "name": "awsp",
   "version": "0.2.0",
   "description": "Switch AWS Profiles easily",
+  "type": "module",
   "main": "index.js",
   "homepage": "https://github.com/johnnyopao/awsp",
+  "engines": {
+    "node": ">=20.12.0"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test",
     "postinstall": "./postinstall.sh"
   },
   "author": "Johnny Opao",
@@ -15,6 +19,9 @@
     "_awsp": "./run.sh"
   },
   "dependencies": {
-    "inquirer": "^5.0.1"
+    "@inquirer/ansi": "^2.0.5",
+    "@inquirer/core": "^11.1.9",
+    "@inquirer/figures": "^2.0.5",
+    "inquirer": "^13.4.2"
   }
 }
