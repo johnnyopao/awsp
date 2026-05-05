@@ -1,8 +1,14 @@
 #!/bin/sh
 
-AWS_PROFILE="$AWS_PROFILE" _awsp_prompt
+AWS_PROFILE="$AWS_PROFILE" _awsp_prompt "$@"
 
-selected_profile="$(cat ~/.awsp)"
+awsp_file="${HOME}/.awsp"
+selected_profile=""
+
+if [ -f "$awsp_file" ]
+then
+  selected_profile="$(cat "$awsp_file")"
+fi
 
 if [ -z "$selected_profile" ]
 then
